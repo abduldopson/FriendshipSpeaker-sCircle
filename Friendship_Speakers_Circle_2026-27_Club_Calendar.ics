@@ -92,12 +92,13 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fsc-board-20261202@friendship-speakers-circle
-DTSTAMP:20261016T142600Z
-DTSTART;TZID=America/New_York:20261202T180000
-DTEND;TZID=America/New_York:20261202T183000
+DTSTAMP:20261207T020200Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261207T180000
+DTEND;TZID=America/New_York:20261207T190000
 SUMMARY:Friendship Speaker’s Circle Executive Board Meeting
-DESCRIPTION:Regular school day.
-STATUS:TENTATIVE
+DESCRIPTION:Rescheduled from December 2. Midyear board planning.
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fsc-20261214@friendship-speakers-circle
@@ -144,10 +145,14 @@ STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
 UID:fsc-20270125@friendship-speakers-circle
-DTSTAMP:20261016T142600Z
-DTSTART;TZID=America/New_York:20270125T180000
+DTSTAMP:20261207T020200Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20270125T171500
 DTEND;TZID=America/New_York:20270125T190000
-SUMMARY:Friendship Speaker’s Circle Club Meeting
+SUMMARY:In-Person Friendship Speaker’s Circle Meeting and Celebration
+DESCRIPTION:Dinner and fellowship 5:15-6 PM. Meeting 6-7 PM.
+ Pathways Challenge concludes. November Member of the Month announced.
+LOCATION:Venue to be announced
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -303,6 +308,15 @@ DTSTART;TZID=America/New_York:20270617T180000
 DTEND;TZID=America/New_York:20270617T184500
 SUMMARY:REVIEW DATE — Friendship Speaker’s Circle Member Learning Lab
 DESCRIPTION:Friendship calendar shows June 17 as the last day of school for teachers. Consider cancelling or moving this Learning Lab.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:fsc-pathways-workshop-20261209@friendship-speakers-circle
+DTSTAMP:20261207T020200Z
+DTSTART;TZID=America/New_York:20261209T180000
+DTEND;TZID=America/New_York:20261209T190000
+SUMMARY:Proposed Pathways Live Workshop
+DESCRIPTION:Proposed launch session for the Ten-Step Pathways Journey.
 STATUS:TENTATIVE
 END:VEVENT
 END:VCALENDAR

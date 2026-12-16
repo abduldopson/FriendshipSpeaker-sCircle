@@ -27,6 +27,7 @@ window.SITE_CONFIG = {
     officerBoardAgenda: "https://drive.google.com/drive/folders/1qhqa2hzzysQWta4Yn9XZRWSehl2X89os?usp=drive_link",
     roleSignup: "https://script.google.com/a/macros/friendshipschools.com/s/AKfycbyZEIzv7_63jYnWHx-WAhOTq_VdZqBfbvo2qhcT8tLEcMD3Hxf3so3uGSggS7it2RYv/exec",
     secureMemberPortal: "https://script.google.com/a/macros/friendshipschools.com/s/AKfycbyZEIzv7_63jYnWHx-WAhOTq_VdZqBfbvo2qhcT8tLEcMD3Hxf3so3uGSggS7it2RYv/exec",
+    leadershipInterestSurvey: "https://script.google.com/a/macros/friendshipschools.com/s/AKfycbyZEIzv7_63jYnWHx-WAhOTq_VdZqBfbvo2qhcT8tLEcMD3Hxf3so3uGSggS7it2RYv/exec#leadership-interest",
     liveClubTracker: "https://docs.google.com/spreadsheets/d/1JhAgNkYHm1djYYn5uMRTtiv8xF6giAgIqMIHCZipZug/edit?usp=sharing",
     awardsTracker: "https://script.google.com/a/macros/friendshipschools.com/s/AKfycbyZEIzv7_63jYnWHx-WAhOTq_VdZqBfbvo2qhcT8tLEcMD3Hxf3so3uGSggS7it2RYv/exec",
     attendanceTracker: "https://docs.google.com/spreadsheets/d/1JhAgNkYHm1djYYn5uMRTtiv8xF6giAgIqMIHCZipZug/edit?usp=sharing",

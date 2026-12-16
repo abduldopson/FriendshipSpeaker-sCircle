@@ -86,6 +86,16 @@
   .action-grid,.sheet-tools,.support-grid,.resource-lanes{grid-template-columns:1fr}
   .workbook-head{display:block}
 }
+
+.leadership-promo{position:relative;z-index:6;padding:0 0 24px;margin-top:-25px}
+.leadership-promo-card{border:2px solid #dfc06b;border-radius:24px;background:linear-gradient(120deg,#fffdf7,#f7edd1);padding:27px;box-shadow:0 12px 36px rgba(18,40,73,.15);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.leadership-promo-card .eyebrow{color:var(--maroon);font-size:.76rem;font-weight:900;letter-spacing:.08em}
+.leadership-promo-card h2{font-size:clamp(1.5rem,3vw,2.4rem);line-height:1.12;color:var(--navy);margin:7px 0 8px}
+.leadership-promo-card p{color:#4f5e72;max-width:700px;margin:0 0 8px}
+.leadership-promo-card .leadership-focus{font-weight:850;color:var(--maroon)}
+.leadership-promo-card .leadership-actions{display:flex;flex-direction:column;gap:10px;min-width:220px}
+.leadership-promo-card .leadership-note{font-size:.78rem;color:#536173;text-align:center}
+@media(max-width:780px){.leadership-promo-card{grid-template-columns:1fr}.leadership-promo-card .leadership-actions{min-width:0}.leadership-promo{margin-top:-12px}}
 </style>
 </head>
 <body>
@@ -153,6 +163,7 @@
 <a class="btn btn-light" data-link="memberResourceDrive" href="#">Open Member Resource Drive</a><span class="login-note">Friendship Google login required</span>
 </div>
 <div class="hub-nav">
+<a href="#leadership-survey">Leadership Survey</a>
 <a href="#participate">Participate</a><span class="login-note">Friendship Google login required</span>
 <a href="#tracking">Track &amp; Recognize</a><span class="login-note">Friendship Google login required</span>
 <a href="#support">Get Support</a>
@@ -161,6 +172,17 @@
 </div>
 </section>
 
+<section class="leadership-promo" id="leadership-survey" aria-labelledby="leadership-promo-title">
+<div class="container"><div class="leadership-promo-card">
+<div>
+<div class="eyebrow">Step into Leadership • Member Opportunity</div>
+<h2 id="leadership-promo-title">Leadership Interest Survey</h2>
+<p class="leadership-focus">Now inviting interest: Sergeant at Arms • January–June 2027</p>
+<p>Interested in serving the club, or exploring a future officer or committee role? Use our secure Member Portal to share your interests, strengths, and availability. The board will review submissions; if multiple members apply for Sergeant at Arms, club members will vote.</p>
+</div>
+<div class="leadership-actions"><a class="btn btn-maroon" data-link="leadershipInterestSurvey" href="https://script.google.com/a/macros/friendshipschools.com/s/AKfycbyZEIzv7_63jYnWHx-WAhOTq_VdZqBfbvo2qhcT8tLEcMD3Hxf3so3uGSggS7it2RYv/exec#leadership-interest">Open Leadership Interest Survey</a><div class="leadership-note">Friendship Google sign-in required. The survey appears first inside the upgraded secure portal.</div></div>
+</div></div>
+</section>
 <section class="portal-launch" aria-labelledby="secure-portal-title">
 <div class="container">
 <div class="portal-launch-card">
